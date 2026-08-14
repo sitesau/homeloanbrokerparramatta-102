@@ -1,0 +1,19 @@
+{
+  "wheel_id": 154,
+  "structure": "umbrella",
+  "slug": "homeloanbrokerparramatta-102",
+  "project": "home-loans-parramatta-costs-5f7a47add5685e14561cc2a9ef287e96172",
+  "parent_t1_ref": "homeloanbrokerparramatta-150",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokerparramatta.com.au",
+  "primary_kw": "home loans parramatta costs",
+  "intended_url": "https://sitesau.github.io/homeloanbrokerparramatta-102/",
+  "writeback_nonce": "5417567f12164034",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/home-loans-parramatta-08cec58169bcbacbc86aa6bce85c2d2fdaf86bc7/",
+      "anchor": "home loans parramatta",
+      "rel": "follow"
+    }
+  ]
+}
